@@ -1,0 +1,74 @@
+/* Body */
+body {
+    background-image: url('/images/bg.png'); /* tu logo de fondo */
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    color: #000; /* texto negro para visibilidad */
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+/* Header */ header { 
+	display: flex; 
+	justify-content: space-between; 
+	align-items: center; 
+	background-color: #54b333; /* verde semitransparente */ 
+	color: #000; 
+	padding: 15px 20px; 
+	border-radius: 8px; 
+	margin-bottom: 30px; 
+	backdrop-filter: blur(5px); /* efecto vidrio */ }
+ header h1 { 
+	font-size: 1.8em; }
+ header p { 
+	font-size: 1em; } 
+header button { 
+	background-color: rgba(255,255,255,0.9); 
+	color: #4CAF50; 
+	border: none; 
+	padding: 10px 20px; 
+	border-radius: 6px; 
+	font-weight: bold; 
+	cursor: pointer; 
+	transition: 0.3s; } 
+header button:hover { 
+	background-color: rgba(255,255,255,1); }
+/* Contenedor de columnas */
+.columns-container {
+    display: flex;
+    gap: 40px; /* separación entre columnas */
+    align-items: flex-start;
+}
+
+/* Columnas */
+.stats-column {
+    width: auto; /* ancho fijo para que no se estiren demasiado */
+    background-color: #54b333; /* fondo sólido */
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Títulos de columnas */
+.stats-column h2 {
+    margin-bottom: 15px;
+    color: #333;
+    font-size: 1.2em;
+}
+
+/* Tablas */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table th,
+table td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: center;
+    background-color: #704e17; /* fondo sólido */
+    color: #000;
+}
+
